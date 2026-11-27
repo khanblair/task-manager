@@ -23,15 +23,15 @@ Phase 0: project setup and docs.
 
 ## Phase status
 
-Phase 0: In progress (docs and AGENTS.md/CLAUDE.md done; repo and Pages setup still open).
+Phase 0: In progress (docs, AGENTS.md/CLAUDE.md, CI, repo, and Pages all set up; the live URL 404s until Phase 1 ships `index.html`, which is expected).
 
 ## Tasks
 
 | ID | Owner | Status | Note |
 | --- | --- | --- | --- |
 | BP-0.1 | Agent | Done | Docs written; `lint-docs.py` reports `errors: 0` |
-| BP-0.2 | Blair | Not started | git init + create `khanblair/task-manager` on GitHub + push |
-| BP-0.3 | Blair | Not started | Enable GitHub Pages (main branch, root) |
+| BP-0.2 | Agent | Done | Repo created public at github.com/khanblair/task-manager over the `github-personal` SSH remote; pushed to `main` |
+| BP-0.3 | Agent | In progress | Pages enabled via API (main branch, root); live URL still returns 404 until Phase 1 ships `index.html` |
 | BP-0.4 | Agent | Done | `AGENTS.md` + `CLAUDE.md` written at repo root |
 | BP-0.5 | Agent | Done | CI workflow + code-smell/security script added; verified against a seeded violation and against the clean repo |
 | BP-1.1 - BP-4.2 | - | Not started | See build-plan.md |
@@ -54,8 +54,8 @@ Phase 0: In progress (docs and AGENTS.md/CLAUDE.md done; repo and Pages setup st
 
 | # | Question | Owner | Date | Status |
 | --- | --- | --- | --- | --- |
-| 1 | GitHub repo `khanblair/task-manager` not yet created | Blair | 2026-11-27 | Open |
-| 2 | GitHub Pages not yet enabled on that repo | Blair | 2026-11-27 | Open |
+| 1 | GitHub repo `khanblair/task-manager` not yet created | Blair | 2026-11-27 | Resolved 2026-11-27: repo created, public |
+| 2 | GitHub Pages not yet enabled on that repo | Blair | 2026-11-27 | Resolved 2026-11-27: enabled, serves `main` root; URL 404s until Phase 1 adds `index.html` |
 | 3 | Exact accent teal may need a small adjustment once seen rendered in-browser | Blair/Agent | 2026-11-27 | Open, low priority |
 
 ## Session log
@@ -64,7 +64,7 @@ Phase 0: In progress (docs and AGENTS.md/CLAUDE.md done; repo and Pages setup st
 | --- | --- | --- | --- |
 | 2026-11-27 | Blair + Agent | Scoped the project (site location, task fields, backup, theme behavior) via AskUserQuestion; wrote the full `docs/` set for the task-manager static site | Run the docs lint; then BP-0.2 and BP-0.3 (repo + Pages setup); then Phase 1 static shell |
 | 2026-11-27 | Blair + Agent | Added `AGENTS.md` (tool-agnostic rules, code smells, security, git, definition of done, accessibility) and a thin `CLAUDE.md` pointer at repo root | BP-0.2 and BP-0.3 (repo + Pages setup); then Phase 1 static shell |
-| 2026-11-27 | Blair + Agent | Added `.github/workflows/ci.yml` + `.github/scripts/check-code-smells.py` (code smells, security rules, HTML validation); verified it against a seeded violation and the clean repo; updated architecture.md/code-standards.md/build-plan.md to match. Now doing BP-0.2 (git init, create `khanblair/task-manager`, push) and BP-0.3 (enable Pages) | Phase 1 static shell |
+| 2026-11-27 | Blair + Agent | Added `.github/workflows/ci.yml` + `.github/scripts/check-code-smells.py` (code smells, security rules, HTML validation); verified it against a seeded violation and the clean repo; updated architecture.md/code-standards.md/build-plan.md to match. Did BP-0.2 (git init, created public repo `khanblair/task-manager` over `github-personal` SSH, pushed) and BP-0.3 (enabled Pages via API). CI run and Pages build both succeeded; live URL 404s as expected (no `index.html` yet) | Phase 1 static shell |
 
 ## File changes log
 
